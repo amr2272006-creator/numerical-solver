@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Numerical Solver</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>Numerical Methods Solver</header>
+
+<div class="card" id="menu">
+<button onclick="start('bisection')">Bisection</button>
+<button onclick="start('false')">False Position</button>
+<button onclick="start('newton')">Newton</button>
+<button onclick="start('secant')">Secant</button>
+<button onclick="start('fixed')">Fixed Point</button>
+</div>
+
+<div id="solver" class="hidden">
+
+<div class="card">
+<div id="inputs"></div>
+<button onclick="solve()">Solve</button>
+<button onclick="back()">Back</button>
+</div>
+
+<div class="card">
+<table>
+<thead id="thead"></thead>
+<tbody id="tbody"></tbody>
+</table>
+<div id="final"></div>
+</div>
+
+</div>
+
+<script src="js/math.js"></script>
+<script src="js/bisection.js"></script>
+<script src="js/falsePosition.js"></script>
+<script src="js/newton.js"></script>
+<script src="js/secant.js"></script>
+<script src="js/fixedPoint.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
